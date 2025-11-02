@@ -50,3 +50,9 @@ func main() {
 		time.Sleep(200 * time.Millisecond)
 	}
 }
+
+func (r *RateLimiter) Wait() {
+	for !r.Allow() {
+		time.Sleep(10 * time.Millisecond)
+	}
+}
