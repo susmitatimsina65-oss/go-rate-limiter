@@ -47,7 +47,7 @@ func main() {
 		} else {
 			fmt.Printf("Request %d: rate limited\n", i+1)
 		}
-		time.Sleep(200 * time.Millisecond)
+		time.Sleep(100 * time.Millisecond)
 	}
 }
 
